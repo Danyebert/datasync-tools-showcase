@@ -1,0 +1,10 @@
+# Política de inclusão explícita: apenas a documentação pública revisada.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/docs/
+/docs/*
+!/docs/arquitetura-conceitual.md
+!/docs/modulos.md
+!/docs/seguranca-e-boas-praticas.md
